@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: penguin-smartpark
+    runtime: python
+    plan: free
+    buildCommand: pip install -r libraries/requirements.txt
+    startCommand: python -m uvicorn backend.smartpark:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DATABASE_URL
+        sync: false
+      - key: SMARTPARK_ADMIN_PASSWORD
+        sync: false
+      - key: VAPID_SUBJECT
+        sync: false
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false

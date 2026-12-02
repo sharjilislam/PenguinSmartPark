@@ -1,6 +1,6 @@
 from fastapi.testclient import TestClient
 
-from app.main import app, reset_demo_lots
+from backend.main import app, reset_demo_lots
 
 
 def setup_function():

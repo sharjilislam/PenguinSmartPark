@@ -1,7 +1,7 @@
-﻿from app.models import ParkingLot
-from app.access import AccessService
-from app.availability import AvailabilityService
-from app.recommendation import RecommendationService
+﻿from backend.models import ParkingLot
+from backend.access import AccessService
+from backend.availability import AvailabilityService
+from backend.recommendation import RecommendationService
 
 
 def make_lots():

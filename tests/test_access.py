@@ -1,7 +1,7 @@
 ﻿import pytest
 
-from app.models import ParkingLot
-from app.access import AccessService
+from backend.models import ParkingLot
+from backend.access import AccessService
 
 
 @pytest.fixture

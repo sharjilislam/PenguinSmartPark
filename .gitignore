@@ -25,3 +25,7 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# SmartPark runtime and downloaded source data
+smartpark.sqlite3*
+osm-download.xml

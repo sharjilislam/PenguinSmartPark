@@ -1,10 +1,10 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from app.access import AccessService
-from app.availability import AvailabilityService
-from app.models import ParkingLot
-from app.recommendation import RecommendationService
+from backend.access import AccessService
+from backend.availability import AvailabilityService
+from backend.models import ParkingLot
+from backend.recommendation import RecommendationService
 
 app = FastAPI(
     title="Penguin SmartPark",

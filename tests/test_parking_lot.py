@@ -1,5 +1,5 @@
 ﻿import pytest
-from app.models import ParkingLot
+from backend.models import ParkingLot
 
 
 def test_normal_availability():

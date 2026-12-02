@@ -1,7 +1,7 @@
 ﻿import pytest
 
-from app.models import ParkingLot
-from app.recommendation import RecommendationService
+from backend.models import ParkingLot
+from backend.recommendation import RecommendationService
 
 
 def make_lot(lot_id, occupied=5, status="OPEN", allowed=None):

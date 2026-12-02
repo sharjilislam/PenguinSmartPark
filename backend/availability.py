@@ -1,4 +1,4 @@
-﻿from app.models import ParkingLot
+﻿from backend.models import ParkingLot
 
 
 class AvailabilityService:

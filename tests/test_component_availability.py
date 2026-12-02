@@ -1,7 +1,7 @@
 ﻿import pytest
 
-from app.models import ParkingLot
-from app.availability import AvailabilityService
+from backend.models import ParkingLot
+from backend.availability import AvailabilityService
 
 
 def make_lot():

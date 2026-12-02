@@ -1,6 +1,6 @@
 import pytest
 
-from app.models import ParkingLot
+from backend.models import ParkingLot
 
 
 def test_component_model_reports_regular_and_ada_availability():

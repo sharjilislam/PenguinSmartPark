@@ -1,7 +1,7 @@
 import pytest
 
-from app.access import AccessService
-from app.models import ParkingLot
+from backend.access import AccessService
+from backend.models import ParkingLot
 
 
 def make_lot(status="OPEN", allowed=None):

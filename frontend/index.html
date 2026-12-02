@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9e1830">
+  <link rel="manifest" href="/assets/manifest.json">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+  <title>Penguin SmartPark</title>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="wordmark" href="/">Penguin <strong>SmartPark</strong></a>
+    <a id="nav" class="nav" href="/admin">Parking Services</a>
+  </div>
+</header>
+<main class="wrap">
+  <section id="driver" hidden>
+    <div class="intro">
+      <p class="kicker">Youngstown State University</p>
+      <h1>Find campus parking</h1>
+      <p>Choose your destination to find a lot you can use.</p>
+    </div>
+    <form id="search" class="panel filters">
+      <label>Parking user<select id="role"><option value="STUDENT">Student</option><option value="FACULTY_STAFF">Faculty &amp; Staff</option><option value="VISITOR">Visitor</option></select></label>
+      <label>Destination<select id="building" required><option value="">Choose a building</option></select></label>
+      <label class="check"><input id="ada" type="checkbox"> Find ADA parking</label>
+    </form>
+    <p id="visitor-info" hidden>Visitors can buy a $5 day ticket at designated attended lots or decks. Metered visitor spaces have separate posted rates and time limits.</p>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div id="selected" class="panel selected" hidden></div>
+    <div class="heading"><h2>Recommended lots</h2><span id="updated"></span></div>
+    <div id="results" class="cards"></div>
+    <details id="availability" hidden><summary>All eligible lots</summary><div id="lots"></div></details>
+  </section>
+  <section id="admin" hidden>
+    <div class="intro"><p class="kicker">Penguin SmartPark</p><h1>Parking Services</h1></div>
+    <form id="login" class="panel login" hidden>
+      <label>Admin password<input type="password" id="password" required autocomplete="current-password"></label>
+      <button>Sign in</button>
+    </form>
+    <p id="admin-status" role="status"></p>
+    <div id="admin-panel" hidden><button class="secondary" id="logout">Sign out</button><div id="admin-lots" class="cards"></div></div>
+  </section>
+</main>
+</body>
+</html>
