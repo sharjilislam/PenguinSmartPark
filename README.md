@@ -2,7 +2,6 @@
 
 ## Project Information
 
-Course: CSCI 5801 - Software Engineering
 Institution: Youngstown State University
 
 Team Members:
